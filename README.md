@@ -1,4 +1,4 @@
-```md
+
 # CV Fix & Modernization Project
 
 This project focused on transforming a poorly structured and outdated CV into a modern, professional, and ATS-friendly resume using Markdown.
@@ -34,4 +34,4 @@ The final output is a polished, recruiter-friendly CV that is cleaner, more prof
 ---
 
 Created as part of a CV enhancement and formatting project.
-```
+
