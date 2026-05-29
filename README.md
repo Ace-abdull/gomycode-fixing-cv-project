@@ -1,37 +1,20 @@
+# CV Fix & Modernization
 
-# CV Fix & Modernization Project
+This project rewrites a poorly formatted CV into a clean, professional, and ATS-friendly Markdown resume.
 
-This project focused on transforming a poorly structured and outdated CV into a modern, professional, and ATS-friendly resume using Markdown.
+## Files
 
-## Project Goals
+- `broken-cv.md` - Original unpolished CV
+- `fixed-cv.md` - Improved final CV
 
-- Fix formatting inconsistencies
-- Improve readability and visual structure
-- Rewrite weak descriptions into professional achievement-oriented content
-- Apply modern resume best practices
-- Create a clean and maintainable Markdown version
+## Improvements
 
-## Improvements Made
-
-- Added a professional summary section
-- Standardized headings, spacing, and date formatting
-- Rewrote experience descriptions using stronger action verbs
-- Improved professionalism and clarity
-- Organized technical and soft skills properly
-- Enhanced ATS compatibility
-- Converted the final CV into clean Markdown format
-
-## Technologies Used
-
-- Markdown
-- Resume Writing Best Practices
-- ATS Optimization Principles
+- Cleaned formatting and structure
+- Fixed broken characters and inconsistent spacing
+- Added a professional summary
+- Rewrote experience bullets with stronger action verbs
+- Organized skills, education, and languages clearly
 
 ## Result
 
-The final output is a polished, recruiter-friendly CV that is cleaner, more professional, and easier to maintain or convert into other formats such as PDF or HTML.
-
----
-
-Created as part of a CV enhancement and formatting project.
-
+The final CV is easier to read, more professional, and ready to convert into PDF or HTML.
