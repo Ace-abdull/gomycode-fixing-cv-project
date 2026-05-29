@@ -1,73 +1,71 @@
 # John Doe
 
-📍 New York, USA
-📞 +1 123-456-7890
-📧 [johndoe@email.com](mailto:johndoe@email.com)
-🔗 LinkedIn: linkedin.com/johndoe
+New York, USA  
++1 123-456-7890  
+[johndoe@email.com](mailto:johndoe@email.com)  
+LinkedIn: [linkedin.com/johndoe](https://linkedin.com/johndoe)
 
 ---
 
-# Professional Summary
+## Professional Summary
 
-Results-driven Project Manager and Web Developer with experience leading cross-functional teams, managing web-based projects, and developing scalable e-commerce platforms. Skilled in Agile methodologies, problem-solving, team leadership, and modern development tools. Passionate about delivering efficient, secure, and user-focused digital solutions.
-
----
-
-# Professional Experience
-
-## Project Manager
-
-**Innovative Company — New York, USA**
-*2020 – Present*
-
-* Led multiple projects from planning to delivery while ensuring deadlines and quality standards were met.
-* Improved operational workflows and internal company processes to increase efficiency.
-* Coordinated with cross-functional teams to successfully execute business objectives.
-* Monitored project progress, identified risks, and implemented effective solutions.
-* Facilitated communication between stakeholders, developers, and management teams.
+Results-driven Project Manager and Web Developer with experience leading cross-functional teams, managing digital projects, and developing scalable e-commerce platforms. Skilled in Agile methodology, team leadership, communication, Python, Docker, and web development. Focused on delivering secure, efficient, and user-centered digital solutions.
 
 ---
 
-## Web Developer
+## Professional Experience
 
-**Startup Dynamic — Los Angeles, USA**
-*May 2018 – Dec 2019*
+### Project Manager
 
-* Developed and maintained an e-commerce platform with a focus on performance and scalability.
-* Implemented secure payment systems and improved transaction reliability.
-* Collaborated with designers and backend developers to enhance user experience.
-* Optimized application functionality and resolved technical issues efficiently.
-* Participated in testing, debugging, and deployment processes.
+**Innovative Company, New York, USA**  
+*2020 - Present*
+
+- Led multiple projects from planning through delivery while maintaining timelines, quality standards, and stakeholder expectations.
+- Improved internal workflows and company processes to support more efficient project execution.
+- Coordinated cross-functional teams to complete project tasks and achieve business objectives.
+- Tracked project progress, identified risks, and supported timely problem resolution.
+- Facilitated clear communication between stakeholders, developers, and management.
+
+### Web Developer
+
+**Startup Dynamic, Los Angeles, USA**  
+*May 2018 - Dec 2019*
+
+- Developed and maintained an e-commerce platform with a focus on usability, performance, and scalability.
+- Implemented secure payment functionality to support reliable online transactions.
+- Collaborated with team members to improve platform features and user experience.
+- Tested, debugged, and optimized application functionality before deployment.
+- Resolved technical issues to improve stability and overall platform quality.
 
 ---
 
-# Education
+## Education
 
-## Master’s in Computer Science
+### Master's in Computer Science
 
-**University of California**
-*2016 – 2018*
+**University of California**  
+*2016 - 2018*
 
-## Bachelor’s in Computer Science
+### Bachelor's in Computer Science
 
 **University of Los Angeles**
 
 ---
 
-# Skills
+## Skills
 
-* Project Management
-* Team Leadership
-* Agile Methodology
-* Communication
-* Problem Solving
-* Docker
-* Python
-* Web Development
+- Project Management
+- Team Leadership
+- Agile Methodology
+- Communication
+- Problem Solving
+- Web Development
+- Python
+- Docker
 
 ---
 
-# Languages
+## Languages
 
-* English — Fluent
-* French — Professional Working Proficiency
+- English: Fluent
+- French: Professional Working Proficiency
